@@ -1,4 +1,19 @@
- docker run -d -p 8888:8888 -t --name config --restart=always  poc/config-server:0.1 
+`sudo apt-get install linux-image-extra-$(uname -r) linux-image-extra-virtual`
+
+`sudo apt-get install  apt-transport-https  ca-certificates  curl software-properties-common`
+
+
+`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+
+`sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu  $(lsb_release -cs)  stable"`
+
+
+`sudo apt-get update`
+
+
+`sudo apt-get install docker-ce `
+
+docker run -d -p 8888:8888 -t --name config --restart=always  poc/config-server:0.1 
 
  docker run -d -p 8761:8761 -t --name discovery --restart=always  poc/eureka-point:0.1 
 
