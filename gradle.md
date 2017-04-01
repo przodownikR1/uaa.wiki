@@ -1,0 +1,1 @@
+ ./gradlew bootrun -PjvmArgs='-Xms64m -Xmx128m'
