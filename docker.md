@@ -13,33 +13,33 @@
 
 `sudo apt-get install docker-ce `
 
-docker run -d -p 8888:8888 -t --name config --restart=always  poc/config-server:0.1 
+_docker run -d -p 8888:8888 -t --name config --restart=always  poc/config-server:0.1 _
 
- docker run -d -p 8761:8761 -t --name discovery --restart=always  poc/eureka-point:0.1 
+ _docker run -d -p 8761:8761 -t --name discovery --restart=always  poc/eureka-point:0.1 _
 
- docker run -d -p 8040:8040 -t --name adminDashboard --restart=always  poc/admin-dashboard:0.1  
+ _docker run -d -p 8040:8040 -t --name adminDashboard --restart=always  poc/admin-dashboard:0.1  _
 
- docker run -d -p 8050:8050 -t --name hystrixDashboard --restart=always  poc/hystrix-dashboard:0.1  
+ _docker run -d -p 8050:8050 -t --name hystrixDashboard --restart=always  poc/hystrix-dashboard:0.1  _
 
- docker run -d -p 8060:8060 -t --name zipkinDashboard --restart=always  poc/zipkin-dashboard:0.1  
+ _docker run -d -p 8060:8060 -t --name zipkinDashboard --restart=always  poc/zipkin-dashboard:0.1  _
 
- docker run -d -p 8070:8070 -t --microserviceDashboard --restart=always  poc/microservices-dashboard:0.1
+ _docker run -d -p 8070:8070 -t --microserviceDashboard --restart=always  poc/microservices-dashboard:0.1_
 
- docker run -d -p 9001:9001 -t --name gatewayAPI --restart=always poc/gateway-api:0.1 
+ _docker run -d -p 9001:9001 -t --name gatewayAPI --restart=always poc/gateway-api:0.1 _
 
- docker run -d -p 9010:9010 -t --name carService --restart=always  poc/car-service:0.1
+ _docker run -d -p 9010:9010 -t --name carService --restart=always  poc/car-service:0.1_
 
- docker run -d -p 9040:9040 -t --name nbpService --restart=always poc/nbp-service:0.1
+ _docker run -d -p 9040:9040 -t --name nbpService --restart=always poc/nbp-service:0.1_
 
- docker run -d -p 9041:9040 -t --name nbpService1 --restart=always  poc/nbp-service:0.1
+ _docker run -d -p 9041:9040 -t --name nbpService1 --restart=always  poc/nbp-service:0.1_
 
- docker run -d -p 9042:9040 -t --name nbpService2 --restart=always  poc/nbp-service:0.1
+ _docker run -d -p 9042:9040 -t --name nbpService2 --restart=always  poc/nbp-service:0.1_
 
- docker run -d -p 9020:9020 -t --name userService --restart=always poc/user-service:0.1
+ _docker run -d -p 9020:9020 -t --name userService --restart=always poc/user-service:0.1_
 
- docker run -d --name graphite --restart=always -p 80:80 -p 2003-2004:2003-2004 -p 2023-2024:2023-2024 -p 8125:8125/udp -p 8126:8126 hopsoft/graphite-statsd
+ _docker run -d --name graphite --restart=always -p 80:80 -p 2003-2004:2003-2004 -p 2023-2024:2023-2024 -p 8125:8125/udp -p 8126:8126 hopsoft/graphite-statsd_
 
- docker run  -d -p 6379:6379 --name redis -d redis
+ _docker run  -d -p 6379:6379 --name redis -d redis_
 
 
---$ docker run -d -p 5000:5000 --restart always --name registry registry:2
+_--$ docker run -d -p 5000:5000 --restart always --name registry registry:2_
