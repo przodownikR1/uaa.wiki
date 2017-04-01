@@ -1,0 +1,1 @@
+java -Xmx64m  -Xmx128m -jar config-server-0.0.2.jar 
