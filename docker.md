@@ -41,3 +41,20 @@ docker run  -d -p 6379:6379 --name redis -d redis
 
 
 docker run -d -p 5000:5000 --restart always --name registry registry:2
+
+
+cadvisor:
+   image:  google/cadvisor:latest
+   hostname: localhost
+   restart: always
+   networks:
+    - backend
+   expose:
+    - "8080"
+   volumes:
+    - /:/rootfs:ro
+    - /var/run:/var/run:rw
+    - /sys:/sys:ro
+    - /var/lib/docker:/var/lib/docker:ro
+   ports:
+    - "8088:8080" 
