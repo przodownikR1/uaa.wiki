@@ -4,25 +4,12 @@ sudo apt-get install  apt-transport-https  ca-certificates  curl software-proper
 
 
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-
 sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu  $(lsb_release -cs)  stable"
-
-
 sudo apt-get update
-
-
 sudo apt-get install docker-ce 
-
 docker run -d -p 5000:5000 --restart always --name registry registry:2
-
-
-
-
-
-
 docker build -t logstash:1.0 .
 
-source[]
 ----
 scalatech/zipkin-dashboard          0.1                 b9fc22750e5e        13 seconds ago      687 MB
 scalatech/user-service              0.1                 80a5b1951626        14 seconds ago      709 MB
