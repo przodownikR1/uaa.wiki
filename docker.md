@@ -37,6 +37,8 @@ docker run -d -p 9041:9040 -t --name nbpService1 --restart=always  poc/nbp-servi
 
 docker run -d --name graphite --restart=always -p 80:80 -p 2003-2004:2003-2004 -p 2023-2024:2023-2024 -p 8125:8125/udp -p 8126:8126 hopsoft/graphite-statsd
 
+
+
 docker run  -d -p 6379:6379 --name redis -d redis
 
 
@@ -58,3 +60,41 @@ cadvisor:
     - /var/lib/docker:/var/lib/docker:ro
    ports:
     - "8088:8080" 
+
+
+docker build -t logstash:1.0 .
+
+
+
+
+docker tag {} scalatech:5000/discovery-service
+docker tag {} scalatech:5000/config-server 
+
+docker tag {} scalatech:5000/zipkin-dashboard 
+
+docker tag {} scalatech:5000/user-service 
+
+docker tag {} scalatech:5000/nbp-service 
+docker tag {} scalatech:5000/car-service
+docker tag {} scalatech:5000/gateway-api 
+
+docker tag {} scalatech:5000/microservices-dashboard
+
+docker tag {} scalatech:5000/hystrix-dashboard 
+
+docker tag {} scalatech:5000/admin-dashboard
+
+docker tag {}  scalatech:5000/logstash:1.0
+
+docker push scalatech:5000/zipkin-dashboard 
+docker push scalatech:5000/user-service 
+docker push scalatech:5000/car-service
+docker push scalatech:5000/gateway-api 
+docker push scalatech:5000/nbp-service 
+docker push scalatech:5000/discovery-service 
+docker push scalatech:5000/config-server 
+docker push scalatech:5000/microservices-dashboard
+docker push scalatech:5000/hystrix-dashboard 
+docker push scalatech:5000/admin-dashboard
+docker push scalatech:5000/logstash:1.0
+
